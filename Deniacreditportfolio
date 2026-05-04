@@ -1,0 +1,13 @@
+deniacreditportfolio/
+│
+├── README.md
+├── credit-risk-analysis/
+│   └── README.md
+├── underwriting-case-studies/
+│   └── README.md
+├── fraud-transaction-monitoring/
+│   └── README.md
+├── chargeback-analysis/
+│   └── README.md
+├── risk-reporting-dashboards/
+│   └── README.md
